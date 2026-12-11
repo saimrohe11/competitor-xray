@@ -168,7 +168,7 @@ Inspect genuine artifacts generated from our offline mock SaaS fixtures:
 
 If **Competitor X-Ray** saves you hours of manual competitive research and teardown synthesis, consider supporting ongoing open-source tooling:
 
-<a href="https://buymeacoffee.com/saimrohe11">
+<a href="https://buymeacoffee.com/saimrohe20w">
   <img src="https://img.shields.io/badge/Buy_Me_a_Coffee-Support_Open_Source-DC2626?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white" alt="Buy Me a Coffee" />
 </a>
 
