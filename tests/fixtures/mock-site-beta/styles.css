@@ -1,0 +1,11 @@
+:root {
+  --surface: #ffffff;
+  --ink: #111827;
+  --accent: #2563eb;
+}
+
+body {
+  background-color: #ffffff;
+  color: #111827;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}

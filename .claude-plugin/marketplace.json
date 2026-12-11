@@ -1,0 +1,18 @@
+{
+  "name": "competitor-xray-marketplace",
+  "owner": {
+    "name": "saimrohe11",
+    "url": "https://github.com/saimrohe11"
+  },
+  "metadata": {
+    "description": "Competitive Intelligence Forensics & Zero-Plagiarism CRO Bridge Plugin",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "competitor-xray",
+      "source": "./",
+      "description": "Zero-dependency 8-layer competitor website scraper, 90-signature MarTech fingerprinter, multi-competitor battlecard generator, and native cro-content-writer bridge."
+    }
+  ]
+}

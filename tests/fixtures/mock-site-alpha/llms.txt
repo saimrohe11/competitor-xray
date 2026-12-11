@@ -1,0 +1,7 @@
+# Acme Analytics
+> B2B SaaS revenue analytics platform for multi-channel marketing attribution.
+
+## Product & Pricing
+- [Pricing](/pricing.html): Starter $49/mo, Growth $149/mo, Enterprise custom quote.
+- [Comparison](/compare.html): How Acme Analytics compares against legacy spreadsheets.
+- [Customers](/customers.html): Customer reviews and G2 ratings across B2B teams.

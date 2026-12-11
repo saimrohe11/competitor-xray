@@ -1,0 +1,13 @@
+---
+description: Competitor X-Ray forensic scraping ethics, evidence citation, and zero-plagiarism CRO counter-positioning rules
+globs: ["**/*"]
+alwaysApply: true
+---
+
+# Competitor X-Ray Rules (Cursor Adapter)
+
+- Always run `node bin/cli.mjs scan <url>` or `compare <u1> <u2>` using pure Node.js built-ins before synthesizing competitive intelligence.
+- Respect `robots.txt` rules, polite delays (`--delay 400`), and page caps (`--max-pages 12`). Never add auth bypass, paywall bypass, or CAPTCHA evasion code.
+- Cite verbatim `evidenceSnippet` and exact `sourceUrl` from `xray-report.json` for every competitor claim; never fabricate rival pricing, features, or ratings.
+- Load canonical skill guidance from `skills/competitor-xray/SKILL.md` and only 1–3 matching playbooks from `skills/competitor-xray/references/`.
+- Counter-position ethically using `cro-handoff-brief.md` + `saimrohe11/cro-content-writer`, then verify `< 5%` 5-gram overlap and `0` 8-gram verbatim copies via `node scripts/originality-check.mjs`.

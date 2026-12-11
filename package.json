@@ -1,0 +1,42 @@
+{
+  "name": "competitor-xray",
+  "version": "1.0.0",
+  "description": "Zero-dependency Competitor Website Intelligence Scraper, 90-signature MarTech Fingerprinter, Multi-Competitor Battlecard Engine & Anti-Plagiarism CRO Bridge for Claude Code, Google Antigravity, Cursor, Windsurf, and OpenAI Codex.",
+  "type": "module",
+  "main": "./src/crawler/crawl-orchestrator.mjs",
+  "bin": {
+    "competitor-xray": "./bin/cli.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "validate": "node scripts/validate-skill.mjs",
+    "sync": "node scripts/sync-adapters.mjs",
+    "scan": "node bin/cli.mjs scan",
+    "compare": "node bin/cli.mjs compare"
+  },
+  "keywords": [
+    "competitor-intelligence",
+    "web-scraper",
+    "martech-fingerprinting",
+    "cro",
+    "seo-geo",
+    "battlecard",
+    "claude-code",
+    "antigravity",
+    "cursor",
+    "codex"
+  ],
+  "author": "saimrohe11",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/saimrohe11/competitor-xray.git"
+  },
+  "homepage": "https://github.com/saimrohe11/competitor-xray#readme",
+  "bugs": {
+    "url": "https://github.com/saimrohe11/competitor-xray/issues"
+  }
+}

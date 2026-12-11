@@ -1,0 +1,23 @@
+{
+  "name": "competitor-xray",
+  "version": "1.0.0",
+  "description": "Zero-dependency forensic competitor intelligence scraper, 90-signature MarTech fingerprinter, battlecard diff engine, and anti-plagiarism CRO bridge for cro-content-writer.",
+  "author": {
+    "name": "saimrohe11",
+    "url": "https://github.com/saimrohe11/competitor-xray"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/saimrohe11/competitor-xray",
+  "keywords": [
+    "competitive-intelligence",
+    "web-scraping",
+    "cro",
+    "martech-fingerprinting",
+    "seo-geo",
+    "battlecard",
+    "copywriting"
+  ],
+  "skills": [
+    "./skills/competitor-xray"
+  ]
+}

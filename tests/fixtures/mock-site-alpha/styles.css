@@ -1,0 +1,20 @@
+:root {
+  --bg-obsidian: #09090b;
+  --surface-card: #18181b;
+  --accent-crimson: #dc2626;
+  --text-primary: #f4f4f5;
+  --font-display: 'Space Grotesk', sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #09090b;
+    color: #f4f4f5;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+.hero-btn {
+  background-color: #dc2626;
+  color: #ffffff;
+}

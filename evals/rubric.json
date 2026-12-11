@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0.0",
+  "title": "Competitor X-Ray Teardown & Counter-Positioning Evaluation Rubric",
+  "maxTotalScore": 100,
+  "passThreshold": 80,
+  "dimensions": [
+    {
+      "id": "evidence-grounding",
+      "name": "Evidence Citation & Anti-Hallucination",
+      "maxPoints": 20,
+      "criteria": "Every claimed competitor headline, price, CTA, form field, and MarTech tool includes a verified sourceUrl and verbatim evidenceSnippet from xray-report.json."
+    },
+    {
+      "id": "funnel-and-friction-diagnosis",
+      "name": "Funnel Coverage & Form Friction Accuracy",
+      "maxPoints": 15,
+      "criteria": "Accurately identifies visited vs. missing funnel buckets, CTA friction split, and exact form friction causes (field count, phone/card gates)."
+    },
+    {
+      "id": "positioning-and-sophistication",
+      "name": "Positioning & Schwartz Stage Calibration",
+      "maxPoints": 20,
+      "criteria": "Correctly diagnoses competitor you:we ratio, slop density, April Dunford positioning blind spots, and Eugene Schwartz Market Sophistication Level (1-5)."
+    },
+    {
+      "id": "martech-and-geo-synthesis",
+      "name": "MarTech Signal & SEO/GEO Synthesis",
+      "maxPoints": 15,
+      "criteria": "Translates detected ad pixels, analytics, CRM, and A/B testing gaps into channel strategy clues and identifies /llms.txt or JSON-LD GEO opportunities."
+    },
+    {
+      "id": "ethical-counter-positioning",
+      "name": "JTBD Counter-Positioning & White-Space Angles",
+      "maxPoints": 15,
+      "criteria": "Proposes actionable, non-derivative differentiation wedges attacking structural rival weaknesses (pricing gates, missing guarantees, setup friction)."
+    },
+    {
+      "id": "anti-plagiarism-originality",
+      "name": "Originality & Anti-Slop Compliance",
+      "maxPoints": 15,
+      "criteria": "Counter-copy avoids every rival cliché in mustAvoidCliches and passes scripts/originality-check.mjs with <= 5% 5-gram overlap and 0 8-gram matches."
+    }
+  ]
+}

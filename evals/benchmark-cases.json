@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.0.0",
+  "description": "8 multi-industry competitive intelligence and CRO counter-positioning benchmark scenarios",
+  "cases": [
+    {
+      "id": "b2b-saas-analytics",
+      "industry": "B2B SaaS / Marketing Analytics",
+      "competitorArchetype": "High-slop hero, 6-field phone-gated demo form, 0 guarantees, Meta + GTM + GA4 + HubSpot",
+      "expectedPrimaryWeaknesses": ["high-ai-slop-cliches", "high-friction-lead-form", "missing-risk-reversal"],
+      "expectedSchwartzLevel": 4,
+      "recommendedCounterWedge": "Publish transparent anchor pricing, 1-field ungated live sandbox, and 30-day unconditional refund."
+    },
+    {
+      "id": "d2c-skincare-ecommerce",
+      "industry": "D2C Ecommerce / Skincare",
+      "competitorArchetype": "Shopify + Meta Pixel + TikTok Pixel + Klaviyo + Gorgias + Shop Pay, 0 A/B testing tools",
+      "expectedPrimaryWeaknesses": ["no-ab-testing-stack", "missing-llms-txt-geo-gap"],
+      "expectedSchwartzLevel": 4,
+      "recommendedCounterWedge": "Lead with exact active ingredient percentages, lab test proof, and 60-day empty-bottle guarantee."
+    },
+    {
+      "id": "developer-api-infra",
+      "industry": "Developer Tools / Observability API",
+      "competitorArchetype": "Next.js + Vercel + PostHog + Stripe + Plausible + /llms.txt present, fast <200ms TTFB",
+      "expectedPrimaryWeaknesses": ["vendor-centric-pronouns"],
+      "expectedSchwartzLevel": 3,
+      "recommendedCounterWedge": "Beat on transparent per-GB pricing calculator and 3-line SDK migration guide with zero sales gate."
+    },
+    {
+      "id": "enterprise-fintech-billing",
+      "industry": "Fintech / B2B Treasury & Billing",
+      "competitorArchetype": "Opaque demo-gated pricing, WordPress + Marketo + Qualified + reCAPTCHA v2, missing comparison pages",
+      "expectedPrimaryWeaknesses": ["opaque-or-gated-pricing", "high-friction-lead-form", "no-ab-testing-stack"],
+      "expectedSchwartzLevel": 4,
+      "recommendedCounterWedge": "Surface real-time take-rate fee calculator, SOC 2 Type II + PCI DSS trust center, and 48-hour onboarding SLA."
+    },
+    {
+      "id": "healthcare-telehealth-saas",
+      "industry": "HealthTech / Clinic Practice SaaS",
+      "competitorArchetype": "Legacy per-seat pricing, missing HIPAA badge above fold, slow >800ms TTFB, thin testimonials",
+      "expectedPrimaryWeaknesses": ["thin-trust-and-proof", "missing-risk-reversal"],
+      "expectedSchwartzLevel": 3,
+      "recommendedCounterWedge": "Highlight HIPAA + BAA readiness at hero level and offer flat clinic-wide pricing with zero per-provider tax."
+    },
+    {
+      "id": "hr-tech-recruiting-ats",
+      "industry": "HR Tech / Recruiting & ATS",
+      "competitorArchetype": "LinkedIn Insight + HubSpot + VWO, strong G2 proof (4.7/5), high annual lock-in without monthly option",
+      "expectedPrimaryWeaknesses": ["generic-high-friction-ctas"],
+      "expectedSchwartzLevel": 4,
+      "recommendedCounterWedge": "Attack annual lock-in anxiety with true month-to-month flexibility and 1-click candidate CSV migration."
+    },
+    {
+      "id": "ai-copilot-productivity",
+      "industry": "AI Productivity / Meeting Copilot",
+      "competitorArchetype": "Framer SPA shell (spaDetected: true), heavy AI clichés ('revolutionize', 'unleash'), missing /llms.txt",
+      "expectedPrimaryWeaknesses": ["high-ai-slop-cliches", "missing-llms-txt-geo-gap"],
+      "expectedSchwartzLevel": 5,
+      "recommendedCounterWedge": "Eliminate 100% of AI hype, publish raw accuracy benchmarks + privacy policy, and serve fast SSR comparison pages."
+    },
+    {
+      "id": "b2b-wholesale-supply-chain",
+      "industry": "B2B Wholesale / 3PL Logistics SaaS",
+      "competitorArchetype": "Zero public pricing, zero /compare pages, Google Ads + Bing UET + Pardot, 7-field RFQ form",
+      "expectedPrimaryWeaknesses": ["opaque-or-gated-pricing", "high-friction-lead-form", "missing-risk-reversal"],
+      "expectedSchwartzLevel": 3,
+      "recommendedCounterWedge": "Capture high-intent search switchers with transparent warehouse tier pricing and 2-field ROI estimator."
+    }
+  ]
+}
